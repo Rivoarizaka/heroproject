@@ -1,65 +1,54 @@
-import Image from "next/image";
+import { FaCalendarAlt, FaArrowDown } from "react-icons/fa";
 
-export default function Home() {
+export default function Hero() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.js file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <section className="bg-black text-white flex flex-col min-h-screen py-16 px-8 items-center justify-center">
+      <div className="max-w-3xl mx-auto">
+        {/* Bulle */}
+        <div className="flex justify-center mb-6">
+          <div className="bg-white text-black flex flex-row items-center justify-center px-6 py-4 rounded-full font-semibold shadow-md">
+            <img src="/2_Logo_Bulle.png" alt="Logo" className="w-10 h-10 mr-2" />
+            <div className="text-lg md:text-xl font-bold">
+              CRÉER UN SITE WEB <span className="underline"> VRAIMENT</span> UNIQUE
+            </div>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        {/* Headline */}
+        <h1 className="text-center text-4xl md:text-5xl font-semibold leading-tight mb-6">
+          Votre <span className="text-[#70DAAC]">site</span> doit <span className="text-[#70DAAC]">donner envie</span>{" "}
+          de <br />
+          <span className="text-[#70DAAC]">rester</span>, pas de{" "}
+          <span className="line-through text-black">
+            <span className="text-[#70DAAC]">revenir</span>
+            <span className="text-white"> en</span> <br />
+            <span className="text-[#70DAAC]"> arrière</span>
+          </span>
+          .
+        </h1>
+
+        {/* Subheadline */}
+        <p className="text-center text-lg md:text-xl text-gray-400 mb-8">
+          Design moderne, SEO solide, Suivi complet :<br />
+          on construit un site qui retient vos visiteurs et vous apporte des résultats.
+        </p>
+
+        {/* Buttons */}
+        <div className="flex flex-col md:flex-row items-center justify-center gap-18 md:gap-4">
+          <div className="relative">
+            <img src="/3_Un_Ptit_Click.png" alt="Decoration" className="absolute top-8 -left-16" />
+            <button className="flex items-center gap-2 px-6 py-3 rounded-lg text-black font-semibold bg-gradient-to-r from-[#70DAAC] to-[#2EA07C] hover:from-[#2EA07C] hover:to-[#70DAAC]">
+              <FaCalendarAlt />
+              Prendre RDV
+            </button>
+          </div>
+          {/* Button 2 */}
+          <button className="flex items-center gap-2 px-6 py-3 rounded-lg border border-[#70DAAC] text-[#70DAAC] font-semibold hover:bg-[#70DAAC] hover:text-black">
+            <FaArrowDown />
+            Découvrir nos projets
+          </button>
         </div>
-      </main>
-    </div>
+      </div>
+    </section>
   );
 }
